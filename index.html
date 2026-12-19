@@ -13,6 +13,15 @@
 		<link rel="stylesheet" href="assets/css/noscript.css" />
 	</noscript>
 	<style>
+.journey { clear: both; padding-top: 1rem; margin-bottom: 3rem; }
+.journey-list { list-style: none; border-left: 3px solid #9eb5cc; margin: 1.5rem 0 0 0.6rem; padding: 0; }
+.journey-list > li { list-style: none; position: relative; padding: 0 0 1.4rem 2rem; }
+.journey-list > li::before { content: ""; position: absolute; left: -0.6rem; top: 1.5rem; width: 1rem; height: 1rem; border-radius: 50%; background: #365c81; border: 3px solid #fff; box-shadow: 0 0 0 2px #9eb5cc; }
+.journey-list article { background: #f6f9fc; border: 1px solid #dbe5ee; border-radius: 0.7rem; padding: 1.35rem 1.5rem; }
+.journey-list h3 { margin: 0.35rem 0 0.55rem; }
+.journey-list p { margin: 0 0 0.5rem; }
+.journey-date { color: #365c81; font-weight: 700; font-size: 0.9rem; letter-spacing: 0.02em; }
+@media screen and (max-width: 480px) { .journey-list > li { padding-left: 1.3rem; } .journey-list article { padding: 1rem; } }
 		body,
 		input,
 		select,
@@ -151,7 +160,7 @@
 			<ul>
 				<li><a href="#top">Home</a></li>
 				<li><a href="#work">Selected work</a></li>
-				<li><a href="#experience">Experience</a></li>
+<li><a href="#journey">My journey</a></li>>
 				<li><a href="#skills">Skills &amp; certifications</a></li>
 				<li><a href="#education">Education</a></li>
 				<li><a href="#connect">Connect</a></li>
@@ -166,7 +175,20 @@
 						version—from agentic applications and knowledge graphs to modern data platforms.</p>
 					<p>Snowflake · Ontology · Agents · Data modernization</p>
 				</header>
-				<h2 id="work">Selected work</h2>
+<section id="journey" class="journey">
+	<h2>My journey</h2>
+	<p>From petroleum engineering to data engineering and enterprise AI, here are the milestones that shaped my work.</p>
+	<ol class="journey-list">
+		<li><article><span class="journey-date">2019 · Undergraduate studies</span><h3>B.Tech, Petroleum Engineering</h3><p>Jawaharlal Nehru Technological University Kakinada</p></article></li>
+		<li><article><span class="journey-date">Early career</span><h3>Data engineering · Tech Mahindra</h3><p>I built ETL pipelines and analytical data models for industrial and banking use cases.</p></article></li>
+		<li><article><span class="journey-date">May 2024 – January 2025</span><h3>Data Engineer Intern · Solomo.io</h3><p>My work at Solomo included RAG, data integration and referral-tracking solutions using Snowflake, APIs and Streamlit.</p></article></li>
+		<li><article><span class="journey-date">December 2024 · Graduate studies</span><h3>MS, Business Analytics and Artificial Intelligence</h3><p>The University of Texas at Dallas. My graduate studies overlapped with my internship at Solomo.</p></article></li>
+		<li><article><span class="journey-date">January – September 2025</span><h3>Data Engineer · Solomo.io</h3><p>I continued my data engineering work at Solomo after the internship.</p></article></li>
+		<li><article><span class="journey-date">February 2026 – Present</span><h3>Solutions Architect · Squadron Data</h3><p>I work from discovery and solution scoping through architecture and first builds for enterprise AI and data engagements.</p><a href="#work">Explore my Squadron projects ↓</a></article></li>
+	</ol>
+</section>
+<h2 id="work">Selected work · Squadron Data</h2>
+<p>Explore the projects behind my current role, from agentic applications to data modernization.</p>
 				<section class="tiles">
 					<article class="style1"><span class="image"><img src="images/pic01.jpg" alt="" /></span><a
 							href="#underwriting">
@@ -208,27 +230,6 @@
 							<h2>Working prototypes</h2>
 							<div class="content">
 								<p>From discovery to signed engagement</p>
-							</div>
-						</a></article>
-					<article class="style2"><span class="image"><img src="images/pic07.jpg" alt="" /></span><a
-							href="#experience">
-							<h2>Experience</h2>
-							<div class="content">
-								<p>Architecture, engineering and delivery</p>
-							</div>
-						</a></article>
-					<article class="style3"><span class="image"><img src="images/pic08.jpg" alt="" /></span><a
-							href="#skills">
-							<h2>Skills</h2>
-							<div class="content">
-								<p>Enterprise AI and data platforms</p>
-							</div>
-						</a></article>
-					<article class="style1"><span class="image"><img src="images/pic09.jpg" alt="" /></span><a
-							href="#education">
-							<h2>Education</h2>
-							<div class="content">
-								<p>Business analytics, AI and engineering</p>
 							</div>
 						</a></article>
 				</section>
